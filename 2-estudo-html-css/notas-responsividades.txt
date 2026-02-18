@@ -1,0 +1,32 @@
+-  TAGS PARA RESPONSIVIDADE -
+
+Duas tags pode ser muito util: 'max-widht' e 'min-widht'.
+
+Para as imagens, em vez de usar o tamanho do widht em pixels, usa em '%', exemplo: 'widht: 50%;'.
+
+Para centralizar os itens do site usa-se: 'margin: auto;'.
+
+Para centralizar os itens como imagem ou video no centro da div em um site responsivo, usa-se o comando: 'display: block', para colocar a imagem como bloco e depois 'margin: auto;'."
+
+- RESPONSIVIDADE EM VIDEOS -
+
+Comandos para o video se ajustar automaticamente no site: 
+obs: precisa criar uma div e incluir o video.
+
+- TAG PARA O IFRAME :
+
+'position: absolute;' : Informa que o video tem que ficar dentro da div de forma absoluta.
+
+'top' : Informa o tamanho entre a parte de cima da div e o video, o espaçamento.
+
+'left' : Espaçamento dos lados entre a div e o video.
+
+'width' : Tamanho que ele vai ocupar dentro da div(esquerda e direita), normalmente esse valor é em porcentagem.
+
+'height' : Tamanho que ele vai ocupar dentro da div(cima e baixo), tambem é em porcentagem.
+
+- TAG PARA A DIV DO VIDEO :
+
+'padding-bottom:' : espaçamento interno da parte de baixo do video e a div.
+
+'position: relative;' : Tag que permite a responsividade da div com o site. Por isso a importancia de colocar o video em 'absolute' e a div em 'realative'.

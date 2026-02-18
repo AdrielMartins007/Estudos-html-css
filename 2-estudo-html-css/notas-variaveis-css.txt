@@ -1,0 +1,11 @@
+- VARIAVEIS NO CSS -
+
+:root: 
+É possivel dentro do css criar variaveis, ou seja, vc pode colocar uma determinada cor e dar um nome pra ela e toda vez que o nome da variavel for chamada será aquela cor. O nome da tag é ':root' e para definir vc precisa colocar primeiro dois traços('--') e depois o nome que será da variavel e o que ele irá determinar, exemplo: '--primCor: blue;', ou '--corBotao: green;'. 
+
+Para inserir vc precisar apenas colocar 'var()'.
+
+- TAG GLOBAL -
+
+*:
+Use o asterisco para dar um comando para todo o site.

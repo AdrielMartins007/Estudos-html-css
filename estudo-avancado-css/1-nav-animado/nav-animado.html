@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Botoes animados</title>
+</head>
+
+<style>
+    body {
+        background-color: darkslategray;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 97vh;
+        box-sizing: border-box;/* COMANDO PARA LIMITAR O TAMANHO DA DIV, NADA VAI PASSAR ALEM DO VALOR WIDTH OU HEIGHT QUE VC LIMITOU */
+    }
+
+    nav {
+        background-color: white;
+        width: 600px;
+        height: 30vh;
+        text-align: center;
+        box-sizing: border-box; /* LIMITANDO O TAMANHO DA DIV, NADA ULTRAPASSA O VALOR INFORMADO */
+        border-radius: 20px;
+        padding: 85px;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    nav a {
+        text-decoration: none;
+        font-size: 24px;
+        color: black;
+    }
+
+    nav a::after{
+        content: '';/* CRIANDO UMA TAG DE ESPAÇO ONDE VAMOS CRIAR DENTRO DELA */
+        width: 0%; /* TAMANHO INICIAL SERÁ ZERO PARA QUANDO O MOUSE PASSAR ELE FICAR 100% */
+        height: 3px;
+        display: block; /* TRANSFORMANDO ELA COMO BLOCO PRA PODER FUNCIONAR */
+        background-color: black;
+        transition: 0.4s ease-in-out; /* VELOCIDADE EM QUE ELA IRÁ APARECER E CRESCER NO HOVER */
+    }
+
+    nav a:hover::after{
+        width: 100%; /* TAMANHO DO CRESCIMENTO QUANDO O MOUSE PASSAR POR CIMA */
+    }
+
+</style>
+
+<body>
+
+    <nav>
+        <a href="#">menu</a>
+        <a href="#">explorar</a>
+        <a href="#">artigos</a>
+        <a href="#">fale conosco</a>
+    </nav>
+
+</body>
+
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exemplo de site</title>
+    <link rel="stylesheet" href="css-site-exemplo.css">
+</head>
+
+<style>
+    body {
+        background-image: linear-gradient(to bottom, #759180, #2e3a27);
+        margin: 20px auto;
+        min-width: 100px;
+        max-width: 800px;
+    }
+
+    main {
+        background-color: white;
+        margin: auto;
+        border-radius: 20px;
+        padding: 20px;
+        font-size: 13px;
+        background-color: #edf3e2;
+        text-align: justify;
+        box-shadow: 10px 10px 10px #3b4b32;
+        /* primeiro valor é paro o lado, o segundo para baixo o terceiro é o quanto ela vai sumir, depois vem a cor */
+    }
+
+    h1 {
+        width: 50%;
+        text-align: center;
+        margin: 20px auto;
+        background-color: lightgray;
+        border-radius: 10px;
+    }
+
+    h2 {
+        text-align: center;
+    }
+
+    img {
+        width: 100%;
+        border-radius: 20px;
+    }
+
+    p {
+        font-size: 1.2em;
+        line-height: 25px;
+        /* comando para dar o espaço entre as linhas de cima para baixo */
+    }
+
+    iframe{
+        border-radius: 10px;
+        display: block;
+        margin: auto;
+        position: absolute;/* fala que o video tem que ficar 100% dentro da div */
+        top: 5%;/* comando que ajusta o tamanho da parte de cima para o video */
+        left: 5%;/* comando que ajusta o tamanho do lado do video */
+        width: 90%;/* comando para definir o tamanho do video dentro da div */
+        height: 90%;/* comando para ajustar tambem o tamanho de baixo pra cima */
+    }
+
+    .video{
+        width: 90%;
+        margin: auto;
+        background-color: rgb(184, 181, 181);
+        padding: 15px;
+        border-radius: 10px;
+        padding-bottom: 50%;/* espaçamento interno da parte de baixo do video e a div */
+        position: relative;/* comando que define que a div está em tamanho relativo com o site */
+    }
+</style>
+
+<body>
+    <h1>TITULO PRINCIPAL</h1>
+    <main>
+        <h2>primeiro titulo</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus sed autem quis nemo delectus
+            doloremque
+            illo id suscipit cupiditate quaerat labore tempore provident veritatis, esse, ut totam odit maxime
+            consectetur.
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Assumenda quia aperiam similique, nobis fugit
+            nisi
+            vero adipisci vitae quo eos velit? Pariatur facere explicabo quis eaque eos nemo reiciendis dolorum. Lorem
+            ipsum dolor sit amet consectetur, adipisicing elit. Tempore consequuntur quaerat maiores ratione cum eveniet
+            excepturi unde, eius labore, repellendus, architecto officiis exercitationem nesciunt. Doloremque impedit
+            vel consectetur sit placeat.</p>
+        <br>
+        <img src="https://w0.peakpx.com/wallpaper/726/968/HD-wallpaper-fuji-mountain-black-black-aesthetic.jpg"
+            alt="monte-fugi">
+        <h2>segundo titulo</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus sed autem quis nemo delectus
+            doloremque
+            illo id suscipit cupiditate quaerat labore tempore provident veritatis, esse, ut totam odit maxime
+            consectetur.
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Assumenda quia aperiam similique, nobis fugit
+            nisi
+            vero adipisci vitae quo eos velit? Pariatur facere explicabo quis eaque eos nemo reiciendis dolorum. Lorem
+            ipsum dolor sit amet consectetur adipisicing elit. Ex exercitationem amet commodi laboriosam quia culpa
+            incidunt accusantium. Asperiores aliquid consequatur doloribus adipisci, ducimus eum consectetur cupiditate
+            harum recusandae non reprehenderit?</p>
+        <div class="video">
+            <iframe width="560" height="315"
+                src="https://www.youtube.com/embed/G5RpJwCJDqc?si=ntxiIjdIk8AejXgH&amp;controls=0"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <h2>terceiro titulo</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus sed autem quis nemo delectus
+            doloremque
+            illo id suscipit cupiditate quaerat labore tempore provident veritatis, esse, ut totam odit maxime
+            consectetur.
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Assumenda quia aperiam similique, nobis fugit
+            nisi
+            vero adipisci vitae quo eos velit? Pariatur facere explicabo quis eaque eos nemo reiciendis dolorum. Lorem
+            ipsum, dolor sit amet consectetur adipisicing elit. Atque architecto vitae eius sit nesciunt. Sequi quis
+            ducimus assumenda sunt itaque obcaecati vero veritatis quae nulla quod. Impedit nulla ipsum inventore.</p>
+        <br>
+    </main>
+
+</body>
+
+</html>

@@ -1,0 +1,21 @@
+- TIPOS DE REPOSITORIO -
+
+Existem dois tipo de repositorios, os em nuvem e os locais. 
+
+Os repositorios em nuvem sao aqueles que estao no github, onde vc acessa remotamente de qualquer lugar. Ja os repositorios locais sao os que ficam dentro da sua maquina e vc pode ta fazendo alteração e commits dentro do vscode. Para instalar o github para repositorio local, clique no link: 'https://desktop.github.com/download/'.
+
+------------------------------------------------------------------------------------------------------
+
+- COLOCANDO O SITE NO AR -
+
+É possivel colocar sua pagina no servidor do github, os pontos importantes são: ser publico e ter um arquivo 'index.html', Depois vc vai em 'setting', depois 'pages', coloca o 'branch' como 'main' e depois aperte save. 
+
+Para acessar o link da pagina, coloque o 'https://', depois o nome de usuario, exemplo, 'adrielmartins007'(tudo minusculo), depois coloca 'github.io', o nome do repositorio, exmplo, '3-estudo-html-css' e o nome do arquivo que será aberto.
+exemplo: 
+    'https://adrielmartins007.github.io/3-estudo-html-css/index.html'
+
+------------------------------------------------------------------------------------------------------
+
+- CRIANDO UM QRCODE DO SITE -
+
+Você pode criar também um qrcode do seu site, usando o link do github.io, basta usar o link: 'qr-code-generator.com'.

@@ -1,0 +1,65 @@
+- INCLUINDO IMAGEM DE FUNDO NO SITE -
+
+Comando 'backgroun-image' para incluir uma imagem de fundo no seu body ou na sua caixa de texto. Vc pode pegar ainda imagem dentro do seu dispositivo usando a 'url' e selecionando a imagem que deseja.
+exemplo: 
+    ' background-image: url(imagens/968863.jpg);'.
+
+------------------------------------------------------------------------------------------------------
+
+- COMANDO PARA NAO REPETIR VARIAS IMAGEM NO SITE -
+
+'background-repeat: no-repeat;'.
+Outras comando dentro deo repeat é o: 'repeat(que repete as imagens), repeat-x(repete as imagens em uma linha) e repeat-y(repete as imagens em uma coluna).
+
+Comando para definir o tamanho da imagem de fundo: 'background-size:'.
+
+------------------------------------------------------------------------------------------------------
+
+- MUDANDO A POSIÇÃO DA IMAGEM -
+
+Vc pode colocar a imagem de fundo na posição que quiser, basta usar a tag 'background-position'.
+
+------------------------------------------------------------------------------------------------------
+
+- CENTRALIZANDO A IMAGEM - 
+
+existe a tag 'vh' que pode ser incluida no height ou widht, onde vc coloca a porcentagem que a imagem ou item vai ficar na tela.
+exemplo:
+    'height: 100vh;'
+    (aqui informa que a imagem ira ocupar o espaço de 100% da altuta de tota tela.)
+
+Dentro da mesma função, existe o 'dvh' onde ele é mais responsivo principalmente pra mobile e ocupa 100% da tela mesmo com a barra de navegação do celular.
+
+outro exemplo é 'vw', que diferente do height, vai ocupar todo o espaço lateral da tela.
+
+------------------------------------------------------------------------------------------------------
+
+- IMAGEM PREENCHENDO TODA TELA -
+
+Comando para centralizar totalmente na tela , cortando lados que ficariam de fora, sem perder a qualidade ou mude a largura e a altura é o: 'background-size: cover;'.
+
+Outro comando para exibir totalmente a imagem no site, porem, nao fica totalmente alinhado com a tela é: 'background-size: contain;'
+
+------------------------------------------------------------------------------------------------------
+
+- ROLANDO A TELA E IMAGEM FIXA -
+
+'background-attachment: fixed;' : comando para fixar a imagem mesmo com a rolagem do site.
+
+------------------------------------------------------------------------------------------------------
+
+- TAG PARA FAZER TODOS OS COMANDOS EM UM SÓ - 
+
+Primeiro vc coloca a tag principal: 'background: ;' e ordem é a seguinte: 
+
+color > image > position > repeat > attachment
+
+obs: o 'background-size: cover;' ele precisa ta separado, pq ele normalmente nao funciona junto com a tag rapida.
+
+------------------------------------------------------------------------------------------------------
+
+- CENTRALIZAR UMA DIV OU IMAGEM TOTALMENTE NA TELA -
+
+Para centralizar uma div ou imagem na tela, primeiro vc precisa colocar ela em 'position: absolute', pq a partir dai vc vai configurar a posição dela manualmente. 
+A configuração pode ser usada por duas tags: 'top' e 'left', onde nas duas vc coloca o valor em porcentagem de 50%. 
+Logo após vc centraliza ela com o comando 'transform: translate(-50%, -50%);', Comando essencial que irá centralizar totalmente no centro.

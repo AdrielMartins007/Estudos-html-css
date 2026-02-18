@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>imagem de fundo</title>
+</head>
+
+<style>
+    body {
+        background-image: url(imagens/968863.jpg);
+        /* tag para incluir uma imagem no fundo do site */
+        /* tag 'url' para incluir o arquivo das pastas internas */
+        background-repeat: no-repeat;
+        /* comando para nao repetir a imagem dentro do body/div */
+        background-size: 100%;
+        /* comando para definir o tamanho da imagem de fundo */
+    }
+
+    .retangulo {
+        border: 2px solid black;
+        width: 100%;
+        height: 200px;
+        margin: 10px auto;
+        display: inline-block;
+        border-radius: 10px;
+        background-color: lightgray;
+    }
+
+    #qd1 {
+        background-image: url(imagens/wp6852379.webp);
+        background-position: top top;
+        /* comando para definir a posição da imagem dentro da div */
+    }
+
+    #qd2{
+        background-image: url(imagens/wp6852379.webp);
+        background-position: center center;
+    }
+
+    #qd3{
+        background-image: url(imagens/wp6852379.webp);
+        background-position: bottom;
+    }
+
+    #qd4{
+        background-image: url(imagens/wp6852379.webp);
+        background-position: bottom right;
+    }
+
+    h3{
+        text-align: center;
+        margin: 90px auto;
+    }
+</style>
+
+<body>
+
+    <div class="retangulo" id="qd1">
+        <h3>topo da imagem</h3>
+    </div>
+    <div class="retangulo" id="qd2">
+        <h3 style="color: white;">centro da imagem</h3>
+    </div>
+    <div class="retangulo" id="qd3">
+        <h3 style="color: white;">parte de baixo da imagem</h3>
+    </div>
+    <div class="retangulo" id="qd4">
+
+    </div>
+
+</body>
+
+</html>

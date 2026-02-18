@@ -1,0 +1,17 @@
+- TAGS PARA AGRUPAMENTO EM CAIXAS -
+
+<header> - Usada principalmente para o cabeçalho do site
+
+<nav> - Usada para armazenamento de links e navegação no site
+
+<main> - Onde fica todo o conteudo do site, vc pode armazenar tambem divs dentro
+
+<section> - Pode ser usada dentro da tag main, serve para armazenar em assuntos os conteudos exibidos
+
+<article> - Usada para criar artigos de separação no site
+
+<footer> - Tag para o rodaé do site
+
+- SOMBRA NAS CAIXAS -
+
+box-shadow - Colocando essa tag dentro do css, é possivel incluir dentro da sua caixa, para colocar o tamanho, cor ou alcance, use os seguintes valore: 'box-shadow: 0px 10px 19px 2px black;', onde o primeiro valor é o tamanho da esquerda pra direita, o segundo é de cima para baixo, o terceiro é o desfoque e o quarto é o alcance ou tamanho dela em pixels.

@@ -1,0 +1,28 @@
+- BORDAS E DIVS -
+
+- BORDER :
+Vc pode colocar uma borda de uma maneira rapida é usando o comando 'border'. Primeiro vc coloca o tamanho da borda em pixels, depois o formato e depois a cor da borda, exemplo: 'border: 1px solid black;'.
+
+- PADDING :
+
+Vc tambem pode incluir o padding nas 4 posições de maneira rapida e facil, vc apenas precisa ter noção que os 4 valores sao no sentido horario, ou seja, cima > direita > baixo > esquerda. Exemplo: 'padding: 10px 10px 10px 10px;'. 
+
+- ATIVAÇÃO NO CLICK -
+
+É possivel incluir uma função em um item onde assim que o mouse é passado por cima, ele mude a cor de fundo, o nome é: ':hover', vc coloca depois do nome do item, exemplo: 'div:hover'.
+
+Vc pode colocar uma pequena transição para quando o mouse for pressionado ele dar um atraso na ativação da cor, a tag é: 'transition-duration: .5s;'.
+
+- ITENS NA MESMA LINHA -
+
+Para colocar os itens em uma mesma linha fixa, usa-se o comando 'display: inline-block;'.
+
+- LINKS - 
+
+Comando para assim que o link for clicado e aberto ele mude de cor, ou seja, ele mostra que o site foi visitado, é o: ':visited'.
+
+comando para remover a linha em baixo do link: 'text-decoration: none;'.
+
+comando para colocar a linha sublinhada no texto: 'text-decoration: underline;'.
+
+comando para assim que ele for clicado ou o mouse for pressionado em cima ele executa algum evento como mudar de cor: ':active'.

@@ -1,0 +1,74 @@
+- COMANDO PARA IMPORTAR AS ATUALIZAÇÕES DE COMMIT DO GITHUB -
+
+git fetch origin
+git reset --hard origin/main
+
+- COMANDO PARA CLONAR TODOS OS ARQUIVOS DO REPOSITORIO -
+
+git clone (Acrescenta a url do repositorio)
+---------------------------------------------------------------------------------------
+
+- SITES RECOMENDADOS PARA PALETA DE CORES - 
+
+O primeiro site gera cores automaticamente com a possibilidade de copiar e colocar no seu codigo: 'https://coolors.co/'.
+
+---------------------------------------------------------------------------------------
+
+- CORES POR CODIGOS HEXASDECIMAIS - 
+
+As cores podem ser representadas dentro do html e css atraves de nomes ou codigos. 'style="background-color: #00f"', um exemplo simples é essa cor azul que foi formada atraves de codigos, ou seja, 0 verde, 0 vermelho e o numero maximo f, que dentro do codigo hexadecimal( 0 1 2 3 4 5 6 7 8 9 a b c e f ) é o valor maximo. 
+Outra forma de incluir via codigo é usando o rgb: 'style="background-color: rgb(0, 255, 0)"', nesse caso o valor maximo está no verde. Onde o proprio 'RGB' é a abreviação pra red, green e blue.
+
+---------------------------------------------------------------------------------------
+
+- CRIAÇÃO DE UM DEGRADÊ - 
+
+Para a criação de uma cor em degradê, vc precisa incluir um comando de cor chamado 'background-image', depois selecionar 'linear-gradient'. Dentro dos parenteses vc precisa falar primeiro a localização('to right' ou 'circle') e depois colocar as cores que vc que faça o degradê, pode ser duas ou mais cores.
+
+Se caso no rolamento da pagina, o degradê nao fique aparecendo na parte de baixo da pagina, pode usar o comando 'background-attachment: fixed;' para fixar a cor em toda pagina.
+
+Vc pode usar uma tecnica tambem para sair de uma cor e ficar transparente, basta colocar na segunda cor o nome 'transparent'. exemplo: 
+
+---------------------------------------------------------------------------------------
+
+- FONTES -
+
+Serifadas - São as fontes que tem o pezinho ou detalhes pequenos nas pontas das letras.
+
+sans-serif - São as fontes que nao tem serifas ou detalhes 'bonitos'.
+
+monoespaçada - Onde o tamanho de cada letra são iguais na largura e espaço.
+
+handwriting - São fontes que são iguais a escrita manual
+
+display - São fontes que nao segue nenhuma das regras normais de fonte, são fonte mais divertidas e usadas pra filmes, desenhos ou slogan.
+
+---------------------------------------------------------------------------------------
+
+MEDIDAS ABSOLUTAS - 
+
+cm, mm, in, px, pt, pc
+
+MEDIDAS RELATIVAS - 
+
+em, ex, rem, vw, vh, %
+
+As mais recomendadas são pixels(px) e em(tamanho da fonte atual), cada 'em' tem 16px, ou 16 pixels.
+
+---------------------------------------------------------------------------------------
+
+- FACILIDADE PARA INCLUIR AS FONTES - 
+
+Vc pode ta inserindo as fonte de forma simples e direta, poupando várias linhas do texto. Primeiramente vc coloca o comando, que é 'font:', depois vc inclui na ordem:  'fonte-style -> font-weight -> font-size -> font-family'. Exemplo: 'font: italic bolder 3em 'Work Sans', sans-serif;'. Se caso nao quiser colocar algum dado, vc pode simplismente retirar mas sem perder a ordem.
+
+---------------------------------------------------------------------------------------
+
+- JUSTIFICAÇÃO -
+
+Para alinhar a justificar o texto, use o comando 'text-align: justify;', vc tambem pode usar esse comando para alterar a direção do texto(direita ou esquerda).
+
+outro comando para dar um espaço no inicio de cada paragrafo é o 'text-indent: 30px;'.
+
+- ESPAÇAMENTO ENTRE LINHAS - 
+
+Existe um comando que permite dar um espaçamento entre linhas: 'line-height'.

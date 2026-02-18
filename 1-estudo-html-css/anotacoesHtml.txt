@@ -1,0 +1,63 @@
+COMANDO PARA IMPORTAR AS ATUALIZAÇÕES DE COMMIT DO GITHUB
+
+git fetch origin
+git reset --hard origin/main
+
+-----------------------------------------------------------------------
+
+ANOTAÇÕES HTML - CSS
+
+- DIFERENÇAS DE IMAGENS E EDIÇÃO -
+
+jpeg - Consiste uma imagem com menos qualidade onde o foco maior é o tamanho, ou seja, o tamanho do arquivo fica menor e mais compativel com o carregamento rapido.
+
+png - É uma tipo de imagem com a qualidade muito superior e que tem o fundo transparente, mais usado em site onde vc quer q a imagem fique flutando ou com uma qualidade melhor, por outro lado, constuma ser mais pesado e mais demorado na hora de carregar.
+
+Edição - Se caso precise editar uma determinada imagem, modificando o tamanho e a qualidade pra poder ter mais velocidade no carregamento do seu site, pode se usar o programa chamado gimp (https://www.gimp.org/).
+
+-----------------------------------------------------------------------
+
+-  COMO MUDAR E COMO TER ACESSO AO ICONE DO NAVEGADOR (FAVICON) -
+
+Sites - Você pode ter acesso a uma pagina de favicon através de sites que disponibilizam icones para vc usar na sua pagina.
+    exemplo{
+        IconArchive
+        favicon.cc (Nesse site vc pode ta 'criando' seu favicon manualmente)
+        favicon.io (Aqui vc pode criar icones de forma mais simples atraves de nome, imagens e emoji)
+    }
+
+Como inserir - Dentro do 'head' vc escreve 'link' e clica na opção de 'favicon', depois vc procura dentro da pasta( href ) a imagem que vc salvou.
+
+-----------------------------------------------------------------------
+
+- DICAS E TAGS HTML -
+
+Inclusão de tag - Para vc inserir uma tag em uma determinada frase que vc selecionou, use o atalho 'Ctrl + Shift + p' e pesquise 'envolver com abreviação', depois coloque a tag que vc quer envolver a frase.
+
+Tag de marcação - Existe uma tag para deixar exibido uma marcação como se fosse uma marcador amarelo, é a chamada 'mark'.
+
+Tag para sublinhar em baixo - Tag 'u' para sublinhar o texto.
+
+tag para codigo fonte - Tag '<code>'.
+
+Tag para exibir um codigo formatado - Tag '<pre>'.
+
+tag para abrir o link em outra aba sem sair do seu site: 'target="_blank"'.
+
+-----------------------------------------------------------------------
+
+- CRIAÇÃO DE LISTAS -
+
+listas ordenadas - São listas que são numeradas, para iniciar utiliza-se a tag '<ol>' que vai abrir a lista, e para colocar os itens na lista, ultiza a tag '<li>'.
+
+-----------------------------------------------------------------------
+
+- LINKS INTERNOS E EXTERNOS -
+
+Tags - Para colocar um link externo dentro da sua pagina, utiliza-se a tag '<a>'. É muito importante se necessário e profissional se caso o usuario clicar no link, ele abrir um pagina ao lado do que sobrepor o seu site, para iso utiliza a tag '<target>' depois que vc incluir o link.
+
+link para download - Para colocar um link para download, vc precisa somente mudar o link do site para o link do documento para download, ou seja, 'href="livros/meulivro.pdf"', nesse exemplo esta encaminhando para pasta livros e pro pdf meulivro.pdf.
+
+Audio - Para inserir uma faixa de reprodução para audio, vc pode usar a tag <audio>, procure o arquivo de audio para incluir o audio e depois coloque o comando 'controls autoplay' para poder exibir a midia de audio no seu site.
+
+video - Você pode tambem inserir videos internamente e externamente, de maneira interna é parecida com o audio, so que atraves da tag '<video>', de forma externa e usando como exemplo o youtube, basta vc clicar na opção de compartilhar o video e aparecerá a opção de 'incorporar', vc clica e copia o link e cole no html.

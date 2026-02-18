@@ -1,0 +1,28 @@
+body {
+    background-color: darkslategray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 97vh;
+    font-family: arial black;
+}
+
+div {
+    background-image: linear-gradient(to right, rgb(177, 177, 177), rgb(118, 104, 104), rgb(177, 177, 177)); /* CRIAÇÃO DAS CORES DO DEGRADE */
+    background-size: 500% 100%; /* INFORMANDO O TAMANHO DA IMAGEM DE FUNDO, COM LARGURA DE 500% E ALTURA DE 100%, É NECESSARIO PARA A IMAGEM DESLIZAR AO FUNDO */
+    animation: fundo-colorido 10s ease-in-out infinite alternate; /* INFORMA OS VALORES DA ANIMACAO QUE VC CRIOU */
+    background-clip: text; /* COLOCANDO A IMAGEM QUE ANTES ERA NO FUNDO DA DIV PARA O TEXTO */
+    -webkit-text-fill-color: transparent; /* REMOVENDO A COR DO TEXTO QUE ERA SOLIDO E PRETO PRA TRANSPARENTE */
+    font-size: 100px;
+}
+
+@keyframes fundo-colorido { /* CRIAÇAO DA ANIMACAO */
+    0% {
+        background-position-x: 0%;
+    }
+
+    100% {
+        background-position: 400%;
+    }
+
+}

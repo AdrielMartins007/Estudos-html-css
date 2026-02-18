@@ -1,0 +1,32 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 97vh;
+    background-image: linear-gradient(to right, black, darkred, gray, brown);/* CRIAÇÃO DO DEGRADE */
+    background-size: 400% 100%; /* INFORMANDO O TAMANHO DA LARGURA(500%) E ALTURA(100%), NECESSARIO PARA MOVIMENTAR PARA OS LADOS*/
+    animation: animacao 5s infinite alternate; /* INFORMANDO DADOS DA ANIMAÇÃO COMO A VELOCIDADE, REPETIÇÃO E A AMOSTRA DAS CORES */
+}
+
+div{
+    font-size: 40px;
+    font-family: sans-serif;
+    color: white;
+}
+
+@keyframes animacao {  /* CRIAÇÃO DA ANIMAÇÃO COM O NOME */
+    0%{
+        background-position-x: 0px; /* INFORMANDO QUE O INCIO TERÁ A POSIÇÃO DO EIXO X DE 0PX */
+    }
+
+    100%{
+        background-position: 100%; /* /* NO FINAL DA ANIMAÇÃO, O FUNDO SE MEXE ATÉ 100% DO EIXO X (HORIZONTAL) */
+    }
+}
+

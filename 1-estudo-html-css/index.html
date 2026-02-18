@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudos -html/css</title>
+    <link rel="shortcut icon" href="img/clash-royale.webp" type="image/x-icon"> <!-- EXEMPLO DE INCLUSÃO DO FAVICON -->
+</head>
+
+<body>
+
+    <h1 style="text-align: center; padding: 15px;">Bem vindo as minhas anotações</h1>
+    <hr><br>
+
+    <!-- TAG DE MARCAÇÃO -->
+    <mark>Esse é um texto marcado</mark><br>
+    <!-- TAG PARA SUBLINHAR -->
+    <u>Esse é um texto sublinhado</u><br>
+    <!-- TAG PARA FORMATAR O CODIGO FONTE -->
+    <pre>
+        <!-- TAG PARA CODIGOS -->
+        <code>exemplo de um texto codificado e formatado:
+
+            printf("hello word!");
+        </code>
+    </pre>
+
+    <hr>
+
+    <!-- CRIAÇÃO DE LISTAS -->
+
+    <h3>LISTAS ORDENADAS</h3> <!-- LISTAS ENUMERADAS E ORDEM CRESCENTE -->
+    <ol type="1"><!-- VC PODE ESCOLHER O TIPO DE LISTAGEM ATRAVES DO 'TYPE' -->
+        <li>terminar meus estudos</li>
+        <li>conseguir um emprego na programação</li>
+        <li>me mudar</li>
+        <li>viver uma vida estavel</li>
+        <li>happy end</li>
+    </ol>
+
+    <h3>LISTAS NÃO ORDENADAS</h3><!-- LISTAS COM BOLINHAS -->
+    <ol type="1" start="10"><!--  -->
+        <li>terminar meus estudos</li>
+        <li>conseguir um emprego na programação</li>
+        <li>me mudar</li>
+        <li>viver uma vida estavel</li>
+        <li>happy end</li>
+    </ol>
+
+    <hr>
+
+    <!-- É POSSIVEL INCLUIR UMA LISTA DENTRO DE OUTRA LISTA -->
+
+    <h3>LINGUAGENS</h3>
+    <ul>
+        <li><strong>CONHEÇO</strong></li><br>
+        <ol>
+            <li>c++</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+        </ol><br>
+        <li><strong>NÃO CONHEÇO</strong></li><br>
+        <ol>
+            <li>Assembly</li>
+            <li>TypeScript</li>
+            <li>c#</li>
+        </ol>
+    </ul>
+
+    <hr>
+
+    <!-- CRIAÇÃO PARA LINKS EXTERNOS E INTERNOS -->
+
+    <h3>USANDO LINKS EXTERNOS</h3>
+
+    <P>Você pode acessar meu <a href="https://github.com/AdrielMartins007" target="_blank" rel="external">Github
+            Pessoal</a></P>
+    <!-- tag 'target' para abrir uma segunda pagina ao lado do seu site -->
+
+    <p>Pode acessar tambem nosso segundo site <a href="index2.html">clique aqui</a></p>
+    <!-- Exemplo de link interno -->
+
+    <p>Ou vc pode acessar o <a href="https://youtube.com" target="_blank" rel="external">Youtube</a></p>
+
+    <hr>
+
+    <!-- LINKS PARA DOWNLOAD -->
+
+    <h3>LINKS PARA DOWNLOAD</h3>
+
+    <p>Clique aqui para fazer o download do livro em pdf <a href="livros/meulivro.pdf" target="_blank"
+            download="meulivro.pdf">livro pdf</a></p>
+    <!-- link para download de um arquivo, usando o target para caso abrir o documento, ele abra outra pagina. -->
+
+    <p>Clique aqui para baixar o seu arquivo zip <a href="livros/meulivro.zip" target="_blank">livro zip</a></p>
+    <!-- mesmo link, porem de um arquivo zip para o download diretamente. -->
+
+    <hr>
+
+    <h3>REPRODUÇÃO DE AUDIO</h3>
+
+    <audio src="audio/Cartoon, Jéja - On & On.mp3" controls autoplay></audio>
+    <!-- Tag para incluir o audio dentro do site como forma de reprodução -->
+
+    <hr>
+
+    <h3>REPRODUÇÃO DE VIDEO</h3>
+
+    <video width="350px" controls loop src="videos/video-teste.mp4" controls autoplay></video>
+    <!-- comando para hospedar e reproduzir video no seu site -->
+
+    <br>
+
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/3WG0T2RU6tQ?si=H2_AeKIm3BcdrowB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <!-- reprodução de video extenamente -->
+
+</body>
+
+</html>

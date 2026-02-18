@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>caixa-centralizada</title>
+</head>
+
+<style>
+
+    body{
+        max-width: 800px;
+        min-width: 100px;
+    }
+
+    #total{
+        background-color: rgb(102, 100, 100);
+        width: 500px;
+        height: 500px;
+        border-radius: 20px;
+        border: 1px solid black;
+        position: relative;
+        margin: auto;
+    }
+
+    #dentro{
+        background-color: rgb(65, 185, 81);
+        width: 200px;
+        height: 200px;
+        border-radius: 20px;
+        border: 2px solid black;
+        position: absolute;
+        
+        /* comando para centralizar a div de forma absouta em 50% */
+        top: 50%;
+        left: 50%;
+
+        /* comando para ela centralizar totalmente dentro da div maior */
+        transform: translate(-50%, -50%);
+    }
+</style>
+
+<body>
+
+    <main id="total">
+        <section id="dentro">
+        </section>
+    </main>
+
+</body>
+
+</html>

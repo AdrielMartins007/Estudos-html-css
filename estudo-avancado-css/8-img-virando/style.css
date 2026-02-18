@@ -1,0 +1,56 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    background-color: rgb(14, 33, 49);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 97vh;
+}
+
+main {
+    position: relative; /* COLOCANDO A DIV PRINCIPAL NA POSIÇÃO RELATIVE PARA PODER FAZER AS ANIMAÇÕES E PARA QUE AS DIV DENTRO FAÇA ROTAÇÃO DENTRO DELA SEM ERRO DE SAIR */
+    width: 400px;
+    height: 600px;
+}
+
+main:hover .principal {
+    transform: rotateY(180deg); /* INFORMANDO QUE A ROTAÇÃO DA DIV ONDE ESTAO AS CLASSES, TERÁ UMA ROTAÇÃO A VERTICAL DE 180 GRAUS QUANDO O MOUSE PASSAR POR CIMA*/
+}
+
+.principal {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d; /* FAZ COM QUE A ROTAÇÃO SEJA 3D E NAO 2D, DE FORMA PLANA */
+    transition: .4s; /* INFORMA QUE A ROTAÇÃO(DE 180 GRAUS) SERÁ SUAVE A 0.4 SEGUNDOS */
+}
+
+.frente,
+.costa {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    box-sizing: border-box;
+    backface-visibility: hidden; /* INFORMA PRO NAVEGADOR QUE AO VIRAR EM 180 GRAUS O FUNDO FICARÁ TRANSPARENTE, PARA ASSIM QUE SEJA POSSIVEL MOSTRAR A OUTRA DIV 'COSTA' */
+    box-shadow: 0px 0px 5px black;
+}
+
+.frente {
+    background-image: url(https://wallpaper.forfun.com/fetch/0f/0faffa5239e20701db8c7de8a72be9b8.jpeg);
+    background-size: cover;
+    background-position: center center;
+}
+
+.costa {
+    background-color: white;
+    transform: rotateY(180deg); /* INFORMA QUE A ROTAÇÃO DA IMAGEM DE FUNDO TAMBEM SERÁ 180 GRAUS, PARA QUE GIRE JUNTO COM A DIV 'FRENTE' */
+    padding: 20px;
+    font-size: 30px;
+    font-family: sans-serif;
+    font-style: italic;
+}
